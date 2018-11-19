@@ -11,6 +11,7 @@ _Siga os passo abaixo:_
 * Acesse System > Configuration > Anymarket > Configurações.
 * Insira no OI o código referente ao usuário do Anymarket que sera integrado.
 * Insira em Host o seguinte https://modules.anymarket.com.br/magento
+* PS: Caso possua apenas uma loja, é necessário configurar em "Todas as lojas"  alem da Loja que ira trabalhar.
 
 
 ### Configuração modulo API de Preço
